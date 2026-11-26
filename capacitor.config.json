@@ -1,0 +1,14 @@
+{
+  "appId": "com.orivon.app",
+  "appName": "Orivon",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#F7F5F0",
+    "scheme": "Orivon"
+  },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 800, "backgroundColor": "#F7F5F0", "showSpinner": false },
+    "Keyboard": { "resize": "body" }
+  }
+}
